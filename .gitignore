@@ -1,0 +1,16 @@
+# Compiled classes
+*.class
+out/
+bin/
+
+# Per-user runtime files created by the app
+files/*_Homes.txt
+!files/demo_Homes.txt
+files/temp.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
